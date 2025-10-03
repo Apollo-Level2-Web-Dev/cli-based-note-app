@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "note": "This is my first note",
+    "createdAT": "2024-06-15T10:00:00Z",
+    "updatedAT": "2024-06-15T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "note": "This is my second note",
+    "createdAT": "2024-06-15T11:00:00Z",
+    "updatedAT": "2024-06-15T11:00:00Z"
+  },
+  {
+    "id": 3,
+    "note": "Learn react",
+    "createdAt": "2025-10-03T17:20:57.642Z",
+    "updatedAt": null
+  },
+  {
+    "id": "4",
+    "note": "learn docker",
+    "createdAt": "2025-10-03T17:21:33.645Z",
+    "updatedAt": null
+  },
+  {
+    "id": "5",
+    "note": "nextjs",
+    "createdAt": "2025-10-03T17:22:40.605Z",
+    "updatedAt": null
+  },
+  {
+    "id": "6",
+    "note": "golang",
+    "createdAt": "2025-10-03T17:24:37.729Z",
+    "updatedAt": null
+  },
+  {
+    "id": "7",
+    "note": "postgres",
+    "createdAt": "2025-10-03T17:25:41.635Z",
+    "updatedAt": null
+  }
+]
